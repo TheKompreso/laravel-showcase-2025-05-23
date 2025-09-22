@@ -1,5 +1,8 @@
 ## Laravel - Showcase
 
+### Техническое задание
+https://github.com/TheKompreso/laravel-showcase-2025-05-23/blob/master/Техническое%20задание.md
+
 ### Требования
 - PHP 8.2+
 - Composer
